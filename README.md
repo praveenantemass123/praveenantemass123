@@ -20,13 +20,13 @@ Dual-Degree engineering student at **IIT Kharagpur** building physics-informed R
 - **[Mana-Agent](https://github.com/praveenantemass123/Mana-Agent)** — `Python` `Google GenAI` `DeepSeek` `Streamlit`  
   Human-in-the-loop 5-agent AI pipeline (`Researcher → Analyst → Slide Planner → Verifier → PPTX`) that researches topics online and builds verified PowerPoint decks.
 
-- **[Low-Latency FEC Streaming Transport](https://github.com/praveenantemass123/plivo-systems-23MF3IM07)** — `C` `Python` `Sockets`  
+- **[Low-Latency FEC Streaming Transport](https://github.com/praveenantemass123/realtime-fec-packet-pacer)** — `C` `Python` `Sockets`  
   Real-time packet pacer (4MB burst buffer + 19ms `clock_gettime`/`usleep` pacing + Modulo-35 FEC) achieving `70ms` playout delay and `0.13%` deadline misses.
 
 - **[RouteWeaver](https://github.com/praveenantemass123/ROUTE-WEAVER)** & **[ItemShare Case Study](https://github.com/praveenantemass123/Itemshare_case_study)** — `JavaScript` `React` `Recharts` `Tailwind`  
   Multi-leg Indian Railways elliptic-corridor route finder and interactive Product Management case study dashboards.
 
-> **More:** [IIT KGP 10,642+ Exam Papers Portal](https://github.com/praveenantemass123/IIT-Kgp-question-papers) · [IIT KGP Rapido 3D Blender Sim](https://github.com/praveenantemass123/IIT-Kgp-Rapido-Animation) · [Classic Checkers](https://github.com/praveenantemass123/Classic-Checkers) · [Sudoku](https://github.com/praveenantemass123/sudoku)
+> **More:** [IIT KGP 10,642+ Exam Papers Portal](https://github.com/praveenantemass123/IIT-Kgp-question-papers) · [IIT KGP Rapido 3D Blender Sim](https://github.com/praveenantemass123/IIT-Kgp-Rapido-Animation)
 
 ---
 
